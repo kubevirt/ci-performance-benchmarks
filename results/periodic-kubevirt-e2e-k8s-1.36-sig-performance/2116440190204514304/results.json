@@ -1,0 +1,438 @@
+{
+  "JobDirCreationTime": "2026-10-31T08:44:35.856Z",
+  "VMIResult": {
+    "Values": {
+      "CREATE-events-count": {
+        "value": 108.75121387540138
+      },
+      "CREATE-pods-count": {
+        "value": 121.05266491116964
+      },
+      "GET-leases-count": {
+        "value": 185.55487243304373
+      },
+      "GET-virtualmachineinstances-count": {
+        "value": 101.43083333333334
+      },
+      "LIST-nodes-count": {
+        "value": 2.2222222222222223
+      },
+      "LIST-virtualmachineclusterinstancetypes-count": {
+        "value": 2.2222222222222223
+      },
+      "LIST-virtualmachineclusterpreferences-count": {
+        "value": 2.2222222222222223
+      },
+      "PATCH-nodes-count": {
+        "value": 23.333283951165974
+      },
+      "PATCH-pods-count": {
+        "value": 210.89163694543515
+      },
+      "PATCH-services-count": {
+        "value": 15.555555555555557
+      },
+      "PATCH-validatingadmissionpolicies-count": {
+        "value": 4.444444444444445
+      },
+      "PATCH-validatingadmissionpolicybindings-count": {
+        "value": 2.2222222222222223
+      },
+      "PATCH-virtualmachineinstances-count": {
+        "value": 41.324333783310834,
+        "thresholdResult": {
+          "thresholdValue": 242.10532982233929,
+          "thresholdMetric": "CREATE-pods-count",
+          "thresholdRatio": 0.3413748372548038,
+          "thresholdExceeded": true
+        }
+      },
+      "UPDATE-configmaps-count": {
+        "value": 2.2222222222222223
+      },
+      "UPDATE-leases-count": {
+        "value": 299.99833335185167
+      },
+      "UPDATE-virtualmachineinstances-count": {
+        "value": 572.2191445455521,
+        "thresholdResult": {
+          "thresholdValue": 1210.5266491116963,
+          "thresholdMetric": "CREATE-pods-count",
+          "thresholdRatio": 4.727026414209514,
+          "thresholdExceeded": false
+        }
+      },
+      "WATCH-clusterrolebindings-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-configmaps-count": {
+        "value": 3.3333168725499154
+      },
+      "WATCH-ingresses-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-leases-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-mutatingwebhookconfigurations-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-nodes-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-plugins-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-pods-count": {
+        "value": 2.2222139918305133
+      },
+      "WATCH-rolebindings-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-roles-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-secrets-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-serviceaccounts-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-servicemonitors-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-services-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-validatingadmissionpolicies-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-virtualmachineclusterpreferences-count": {
+        "value": 1.111102880719402
+      },
+      "WATCH-virtualmachinerestores-count": {
+        "value": 1.1111111111111112
+      },
+      "avgVirtAPICPUUsage": {
+        "value": 0.020403499999999998
+      },
+      "avgVirtAPIMemoryUsageInMB": {
+        "value": 168.7955078125
+      },
+      "avgVirtControllerCPUUsage": {
+        "value": 0.03279537777777778
+      },
+      "avgVirtControllerMemoryUsageInMB": {
+        "value": 176.021484375
+      },
+      "avgVirtHandlerCPUUsage": {
+        "value": 0.0007832962789207443
+      },
+      "avgVirtHandlerMemoryUsageInMB": {
+        "value": 15.36952892485119
+      },
+      "maxVirtAPIMemoryUsageInMB": {
+        "value": 210.900390625
+      },
+      "maxVirtControllerMemoryUsageInMB": {
+        "value": 227.95703125
+      },
+      "maxVirtHandlerCPUUsage": {
+        "value": 0.0008446194186838907
+      },
+      "maxVirtHandlerMemoryUsageInMB": {
+        "value": 48.34198288690476
+      },
+      "minVirtAPIMemoryUsageInMB": {
+        "value": 155.662109375
+      },
+      "minVirtControllerMemoryUsageInMB": {
+        "value": 159.71875
+      },
+      "minVirtHandlerCPUUsage": {
+        "value": 0.0007104519158833507
+      },
+      "minVirtHandlerMemoryUsageInMB": {
+        "value": 3.8818359375
+      },
+      "running-phase-count": {
+        "value": 101
+      },
+      "virtControllerWorkqueueAddRate": {
+        "value": 21.053172666666665
+      },
+      "virtControllerWorkqueueDepth": {
+        "value": 0
+      },
+      "virtControllerWorkqueueP99Latency": {
+        "value": 0.05634882661403721
+      },
+      "vmiCreationToRunningSecondsP50": {
+        "value": 15.123994608983953,
+        "thresholdResult": {
+          "thresholdValue": 45,
+          "thresholdExceeded": false
+        }
+      },
+      "vmiCreationToRunningSecondsP95": {
+        "value": 19.735589757069512,
+        "thresholdResult": {
+          "thresholdValue": 60,
+          "thresholdExceeded": false
+        }
+      },
+      "vmiCreationToRunningSecondsP99": {
+        "value": 25.86756662166895
+      },
+      "vmiDeletionToFailedSecondsP50": {
+        "value": 0
+      },
+      "vmiDeletionToFailedSecondsP95": {
+        "value": 0
+      },
+      "vmiDeletionToFailedSecondsP99": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP50": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP95": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP99": {
+        "value": 0
+      }
+    }
+  },
+  "VMResult": {
+    "Values": {
+      "CREATE-events-count": {
+        "value": 744.4344369182251
+      },
+      "CREATE-pods-count": {
+        "value": 72.22222222222223
+      },
+      "GET-leases-count": {
+        "value": 184.441679094282
+      },
+      "PATCH-nodes-count": {
+        "value": 18.888576153694533
+      },
+      "PATCH-pods-count": {
+        "value": 117.77777777777779
+      },
+      "PATCH-virtualmachineinstances-count": {
+        "value": 112.22222222222223,
+        "thresholdResult": {
+          "thresholdValue": 144.44444444444446,
+          "thresholdMetric": "CREATE-pods-count",
+          "thresholdRatio": 1.5538461538461539,
+          "thresholdExceeded": false
+        }
+      },
+      "UPDATE-leases-count": {
+        "value": 298.8888888888889
+      },
+      "UPDATE-virtualmachineinstances-count": {
+        "value": 877.7690211923359,
+        "thresholdResult": {
+          "thresholdValue": 722.2222222222223,
+          "thresholdMetric": "CREATE-pods-count",
+          "thresholdRatio": 12.153724908816958,
+          "thresholdExceeded": false
+        }
+      },
+      "WATCH-clusterrolebindings-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-clusterroles-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-configmaps-count": {
+        "value": 7.777666673143922
+      },
+      "WATCH-controllerrevisions-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-customresourcedefinitions-count": {
+        "value": 6.666588482868078
+      },
+      "WATCH-daemonsets-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-datasources-count": {
+        "value": 2.2222222222222223
+      },
+      "WATCH-datavolumes-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-deployments-count": {
+        "value": 1.1110781902758438
+      },
+      "WATCH-ingresses-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-kubevirts-count": {
+        "value": 7.77774485694251
+      },
+      "WATCH-leases-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-migrationpolicies-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-mutatingwebhookconfigurations-count": {
+        "value": 1.1110781902758438
+      },
+      "WATCH-namespaces-count": {
+        "value": 2.2222222222222223
+      },
+      "WATCH-persistentvolumeclaims-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-plugins-count": {
+        "value": 3.333255149534745
+      },
+      "WATCH-poddisruptionbudgets-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-pods-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-prometheusrules-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-rolebindings-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-secrets-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-serviceaccounts-count": {
+        "value": 1.1110781902758438
+      },
+      "WATCH-services-count": {
+        "value": 2.2221563805516875
+      },
+      "WATCH-storageprofiles-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-validatingadmissionpolicies-count": {
+        "value": 1.1110781902758438
+      },
+      "WATCH-virtualmachinebackups-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-virtualmachinebackuptrackers-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-virtualmachineclusterinstancetypes-count": {
+        "value": 1.1111111111111112
+      },
+      "WATCH-virtualmachineclusterpreferences-count": {
+        "value": 2.2221893013869547
+      },
+      "WATCH-virtualmachineinstancepresets-count": {
+        "value": 2.2222222222222223
+      },
+      "WATCH-virtualmachineinstances-count": {
+        "value": 3.333255149534745
+      },
+      "WATCH-virtualmachinerestores-count": {
+        "value": 3.3333333333333335
+      },
+      "WATCH-virtualmachinesnapshotcontents-count": {
+        "value": 1.1111111111111112
+      },
+      "avgVirtAPICPUUsage": {
+        "value": 0.03473946851851852
+      },
+      "avgVirtAPIMemoryUsageInMB": {
+        "value": 191.79375
+      },
+      "avgVirtControllerCPUUsage": {
+        "value": 0.05786395925925927
+      },
+      "avgVirtControllerMemoryUsageInMB": {
+        "value": 233.469921875
+      },
+      "avgVirtHandlerCPUUsage": {
+        "value": 0.0011186965767464418
+      },
+      "avgVirtHandlerMemoryUsageInMB": {
+        "value": 5.201594735907162
+      },
+      "maxVirtAPIMemoryUsageInMB": {
+        "value": 212.25390625
+      },
+      "maxVirtControllerMemoryUsageInMB": {
+        "value": 243.38671875
+      },
+      "maxVirtHandlerCPUUsage": {
+        "value": 0.001151229037037037
+      },
+      "maxVirtHandlerMemoryUsageInMB": {
+        "value": 6.707662831182065
+      },
+      "minVirtAPIMemoryUsageInMB": {
+        "value": 173.05859375
+      },
+      "minVirtControllerMemoryUsageInMB": {
+        "value": 230.03515625
+      },
+      "minVirtHandlerCPUUsage": {
+        "value": 0.0010793180134680137
+      },
+      "minVirtHandlerMemoryUsageInMB": {
+        "value": 4.384778145032051
+      },
+      "running-phase-count": {
+        "value": 100
+      },
+      "virtControllerWorkqueueAddRate": {
+        "value": 43.5584938271605
+      },
+      "virtControllerWorkqueueDepth": {
+        "value": 0.003667716049382716
+      },
+      "virtControllerWorkqueueP99Latency": {
+        "value": 0.09087984828678064
+      },
+      "vmiCreationToRunningSecondsP50": {
+        "value": 0,
+        "thresholdResult": {
+          "thresholdValue": 45,
+          "thresholdExceeded": false
+        }
+      },
+      "vmiCreationToRunningSecondsP95": {
+        "value": 0,
+        "thresholdResult": {
+          "thresholdValue": 60,
+          "thresholdExceeded": false
+        }
+      },
+      "vmiCreationToRunningSecondsP99": {
+        "value": 0
+      },
+      "vmiDeletionToFailedSecondsP50": {
+        "value": 0
+      },
+      "vmiDeletionToFailedSecondsP95": {
+        "value": 0
+      },
+      "vmiDeletionToFailedSecondsP99": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP50": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP95": {
+        "value": 0
+      },
+      "vmiDeletionToSucceededSecondsP99": {
+        "value": 0
+      }
+    }
+  }
+}
